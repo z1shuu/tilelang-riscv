@@ -1,0 +1,224 @@
+{
+  "date": "2026-10-31",
+  "scope": "Explicit source snapshot; metadata and documentation not included in file hashes",
+  "files": [
+    {
+      "path": "abi.py",
+      "origin": "converter baseline 189",
+      "sha256": "aeadd2b8319722fdd3a8089289e526ad3a6ae998bc5ffde1afb33b220026b0e2",
+      "bytes": 4810
+    },
+    {
+      "path": "capture.py",
+      "origin": "converter baseline 189",
+      "sha256": "12db7b42576a6b4b03e0e839ae420de585148c8e6d48563cdf58557e3cc58a32",
+      "bytes": 13619
+    },
+    {
+      "path": "convert.py",
+      "origin": "converter baseline 189",
+      "sha256": "176ceb2055d040754b6ec21824a85cff7f3a8d70704baa920a61199d804c7856",
+      "bytes": 89502
+    },
+    {
+      "path": "flat_linear.py",
+      "origin": "converter baseline 189",
+      "sha256": "9b24a353d00f05cad5d226cb8b15128d5ef7918e680631f4eda061d2733494ac",
+      "bytes": 11433
+    },
+    {
+      "path": "flat_param.py",
+      "origin": "converter baseline 189",
+      "sha256": "a4f9c33691dc3902d5b7e67acc52bfffa68a85118927d40c4c19c1d9b6bf3f4e",
+      "bytes": 23732
+    },
+    {
+      "path": "frontend.py",
+      "origin": "converter baseline 189",
+      "sha256": "d27ab0ebd2991d8804382ec4fa0b93aa8011aaeca34a433b0ed0463f14c1a8cb",
+      "bytes": 28519
+    },
+    {
+      "path": "guards.py",
+      "origin": "converter baseline 189",
+      "sha256": "8c92b3b57fc8e3d35ea62b7d43aa5632f1cf036e87bf2d9d64f55e736a879d45",
+      "bytes": 9519
+    },
+    {
+      "path": "helper_inline.py",
+      "origin": "converter baseline 189",
+      "sha256": "20e728d14e2b0f636ad940ba618f47e963c8d484f166c678d62a406b80464181",
+      "bytes": 35044
+    },
+    {
+      "path": "lowering.py",
+      "origin": "converter baseline 189",
+      "sha256": "2d0c0f04b91b8f4a3af92f77670ea449c5dc53bb0911ef269b14e8a81f24712b",
+      "bytes": 61386
+    },
+    {
+      "path": "lowering_flat.py",
+      "origin": "converter baseline 189",
+      "sha256": "d24518594431fddddf9174b7e9a451057bdb50259bacec8b11bb3f7e9fe50521",
+      "bytes": 10844
+    },
+    {
+      "path": "multi_capture.py",
+      "origin": "converter baseline 189",
+      "sha256": "46d3702432122dcd32235478e402a6b35c9de56f72623b22fbf708f1ace5517e",
+      "bytes": 5184
+    },
+    {
+      "path": "partial_write.py",
+      "origin": "converter baseline 189",
+      "sha256": "d7fc9a88740c816b09d1889f1338af036e91e2eced1e4f3b726758e7b2ac46be",
+      "bytes": 11255
+    },
+    {
+      "path": "pipeline_lowering.py",
+      "origin": "converter baseline 189",
+      "sha256": "abcb4b4fb26cf60468a2c066f4463e8de4b29542d081871510a2e6050d3ea800",
+      "bytes": 13632
+    },
+    {
+      "path": "program.py",
+      "origin": "converter baseline 189",
+      "sha256": "16177d1b625e591e5f832fb67a7332a886f6bc38b8d0873f174eb43f04ffb913",
+      "bytes": 26989
+    },
+    {
+      "path": "rowcopy.py",
+      "origin": "converter baseline 189",
+      "sha256": "bb8a7e6a4a7d372db78c60a9c5f99461659ade47fda7ac1d79ca368ad3c44303",
+      "bytes": 22553
+    },
+    {
+      "path": "scoped_capture.py",
+      "origin": "converter baseline 189",
+      "sha256": "f2151ade52ae8061c57518c68c082d63debd3ec5a674aa533d19ae0f45f4161c",
+      "bytes": 10485
+    },
+    {
+      "path": "scoped_lowering.py",
+      "origin": "converter baseline 189",
+      "sha256": "70e252df23bc6168ebd9f65c8b92f8c69c3e92f92dc258e425c6793b4e730eef",
+      "bytes": 17182
+    },
+    {
+      "path": "scoped_schedule.py",
+      "origin": "converter baseline 189",
+      "sha256": "0f3c5f21fc27d64623a1a68b7f77bcbe283c4cf556e2ff1131d0f27107690610",
+      "bytes": 5479
+    },
+    {
+      "path": "scoped_validation.py",
+      "origin": "converter baseline 189",
+      "sha256": "06e17e0f8a5a963582b094c76a67c1aad2730cceb85ef80a6fde2129661dba35",
+      "bytes": 3573
+    },
+    {
+      "path": "selection.py",
+      "origin": "converter baseline 189",
+      "sha256": "4d2a62f2a5e118ac1303d1b2c8692ef041c9354489bd4955f87303ca59ec273a",
+      "bytes": 2445
+    },
+    {
+      "path": "semantic.py",
+      "origin": "converter baseline 189",
+      "sha256": "b5b47decc1824eb85a627622a7552554c99b725e48aa183b24a67901aae8a47a",
+      "bytes": 94381
+    },
+    {
+      "path": "source_contract.py",
+      "origin": "converter baseline 189",
+      "sha256": "24c50d07ac6b52baad66a698f1b61c80d348410137e02971ab24fcf633b46ec9",
+      "bytes": 32269
+    },
+    {
+      "path": "thread_atomic.py",
+      "origin": "converter baseline 189",
+      "sha256": "bca58e06cb8a40127e90b6231def9d2f4ad3ba3941ac5423dd594be12910d6fd",
+      "bytes": 6181
+    },
+    {
+      "path": "thread_bindings.py",
+      "origin": "converter baseline 189",
+      "sha256": "7d7a5d5ab0c4bf8cc5a11a3ea25ad2a273cfb2f9b02c9462298517749c2357a5",
+      "bytes": 4367
+    },
+    {
+      "path": "thread_capture.py",
+      "origin": "converter baseline 189",
+      "sha256": "ae8062de8178d744270b52934c1c1ad9d08d45050aee56674ab2b13e6dec3b6b",
+      "bytes": 75341
+    },
+    {
+      "path": "thread_device.py",
+      "origin": "converter baseline 189",
+      "sha256": "2df451863f81d4ce193662b63eeba4b787e60126f159a3303480bafbad4a92e6",
+      "bytes": 22070
+    },
+    {
+      "path": "thread_ir.py",
+      "origin": "converter baseline 189",
+      "sha256": "6df91872b1319e037aefdd04412dda9644fcb3feed3cda504d50eaa9677bca6a",
+      "bytes": 4071
+    },
+    {
+      "path": "thread_lowering.py",
+      "origin": "converter baseline 189",
+      "sha256": "e362e6d9ec99504d6d29832dd4214f1844f60737d723dd2d91bd9a7d7b14a00e",
+      "bytes": 11572
+    },
+    {
+      "path": "thread_ranges.py",
+      "origin": "converter baseline 189",
+      "sha256": "dff27268e2b687ce8874fc1596ba28f8c69881b774c8c3916c7c7739584b41e7",
+      "bytes": 10136
+    },
+    {
+      "path": "thread_runtime.py",
+      "origin": "converter baseline 189",
+      "sha256": "4033595481265592e948d015b5e78f559ea25a8a3258ad9ea29cfeb40dd27d46",
+      "bytes": 6083
+    },
+    {
+      "path": "thread_typing.py",
+      "origin": "converter baseline 189",
+      "sha256": "36f68c732a1b478fe086b7b4b7463af8a2e2e33bb7173f568264558c590c34aa",
+      "bytes": 5115
+    },
+    {
+      "path": "composition.py",
+      "origin": "previous public snapshot 3058b804",
+      "sha256": "be160a05c95996846e6ba308330c4807055499e042063ddb5b128650cf532650",
+      "bytes": 7824
+    },
+    {
+      "path": "test_convert.py",
+      "origin": "previous public snapshot 3058b804",
+      "sha256": "ca3888c6d95c200930c5ffd7df9dc41d40b1aeeb641cabbc9d4f176a6e4df311",
+      "bytes": 8968
+    },
+    {
+      "path": "test_acceptance.py",
+      "origin": "previous public snapshot 3058b804",
+      "sha256": "d78d81cd9777e86140b2adf6867fe3aa72921826aa752d3c77efde291c49f4b6",
+      "bytes": 5402
+    },
+    {
+      "path": "demo_input.py",
+      "origin": "previous public snapshot 3058b804",
+      "sha256": "99583d8a4f747a413b6ebbb9317e71d4c41d7ff1fab49c2a4335ede9745f0222",
+      "bytes": 244
+    },
+    {
+      "path": "demo_convert.py",
+      "origin": "previous public snapshot 3058b804",
+      "sha256": "808c2d6cb1f562e0b486cf5b120ae2d849c679bd183de13823334976ad262690",
+      "bytes": 417
+    }
+  ],
+  "baseline": "20261030-189",
+  "baseline_manifest_sha256": "ee221d4e06b58d535db4da35fb147fa858c25c52ffd3a2b2baa020921bc3a375"
+}
