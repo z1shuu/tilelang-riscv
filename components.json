@@ -1,18 +1,33 @@
 {
-  "date": "2026-10-31",
-  "scope": "Publication source pairing; not an end-to-end compatibility certification",
+  "schema": "tilelang-riscv-monorepo-components/1",
+  "layout": "single repository; two component directories; no submodules",
+  "scope": "repository consolidation, not end-to-end compatibility or numerical recertification",
+  "umbrella_previous_commit": "41d7c578911875d068085d4c009d3dbc9c70b03c",
+  "history_policy": "non-squashed imports; original umbrella and component commits remain reachable",
   "components": [
     {
       "name": "numba2tilelang",
-      "repository": "https://github.com/zishu0131-png/numba2tilelang",
-      "commit": "939ba1b994ad3e5b92c6a8d53a64228a5d0f8032",
-      "baseline": "20261030-189"
+      "path": "components/numba2tilelang",
+      "repository": "https://github.com/z1shuu/tilelang-riscv",
+      "source_repository": "https://github.com/z1shuu/numba2tilelang",
+      "source_commit": "939ba1b994ad3e5b92c6a8d53a64228a5d0f8032",
+      "history_import_commit": "d4986cc6c1dedb1fe6e27ba2242bfee96e294759",
+      "release_manifest": "components/numba2tilelang/release-manifest.json",
+      "manifest_files": 36,
+      "source_bytes_modified": false
     },
     {
       "name": "tilelang2rvv",
-      "repository": "https://github.com/zishu0131-png/tilelang2rvv",
-      "commit": "dd3edbb74df837df33198fe1512f6c9a9c6504c6",
-      "source": "RVV files from umbrella commit 3058b8046098b2ff64fab26ba23a0a5f4a40fe8a"
+      "path": "components/tilelang2rvv",
+      "repository": "https://github.com/z1shuu/tilelang-riscv",
+      "source_repository": "https://github.com/z1shuu/tilelang2rvv",
+      "source_commit": "dd3edbb74df837df33198fe1512f6c9a9c6504c6",
+      "history_import_commit": "53d7439760b29d6ffdf6af1549d9d6cccd08a4f8",
+      "release_manifest": "components/tilelang2rvv/release-manifest.json",
+      "manifest_files": 8,
+      "source_bytes_modified": false
     }
-  ]
+  ],
+  "old_repositories": "retained with migration notices; not archived or deleted",
+  "upstream_contribution_forks_modified": false
 }

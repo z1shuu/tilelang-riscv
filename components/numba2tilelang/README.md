@@ -1,8 +1,10 @@
 # numba2tilelang
 
+> 当前维护位置：本总仓的 `components/numba2tilelang`。计算源码与原独立仓库保持一致；历史发布记录按原日期理解。
+
 Numba CUDA Python → TileLang 源码转换器，研究原型，支持范围由入口、模式、dtype 和布局共同限定。
 
-**[总项目：tilelang-riscv](https://github.com/zishu0131-png/tilelang-riscv) · [下游项目：tilelang2rvv](https://github.com/zishu0131-png/tilelang2rvv)**
+**[总项目：tilelang-riscv](../../README.md) · [下游项目：tilelang2rvv](../tilelang2rvv/README.md)**
 
 ## 在整体中的位置
 
@@ -16,7 +18,7 @@ Numba CUDA Python → 公共 convert → TileLang
 
 ## 快速开始：无需 GPU
 
-Python 3.10+，从本仓库根目录运行：
+Python 3.10+，从本组件目录 `components/numba2tilelang` 运行：
 
 ```sh
 python -B demo_convert.py

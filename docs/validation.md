@@ -1,19 +1,23 @@
 # 验证状态
 
-## 2026-10-31 独立仓库发布
+## 当前仓库整理
 
-| 对象 | 实际检查 | 不代表什么 |
+本次仅合并目录和历史、调整入口与文档，不修改计算源码。
+
+实际合并检查见 [consolidation.md](consolidation.md)。只把本次执行的身份、语法、路径/链接检查与 CPU 文本演示计为新结果；不把历史 GPU/QEMU/硬件结果改称本次通过。
+
+## 保留的历史结果：2026-10-31
+
+| 对象 | 历史实际检查 | 不代表什么 |
 |---|---|---|
-| 转换器 189 的 31 件核心与 5 件辅助/演示/旧诊断 | 文件 SHA、Python AST、本地 import 闭包；CPU 演示 rc0；旧诊断 `Ran 22 tests` / 7 failures / 3 errors | 不代表完整回归、GPU/VLM 数值或性能通过 |
-| RVV 的 8 件既有公开文件 | 保持旧公开字节、SHA、Python AST、本地 import 闭包 | 本次未跑 Clang/QEMU 或真实硬件 |
-| 三仓发布关系 | README 交叉链接、组件固定 commit、GitHub 默认分支与提交身份 | 不代表两段整链兼容性认证 |
+| 转换器 189 的 31 核心 + 5 辅助/演示/旧诊断文件 | SHA、AST、静态 import；CPU 演示 rc0；旧诊断 22 tests，7 failures、3 errors | 非全绿回归，非 GPU/VLM 数值或性能验收 |
+| RVV 8 件既有公开文件 | 旧公开字节、SHA、AST、静态 import | 当次未跑 Clang/QEMU 或实物 |
+| 原三仓发布关系 | 链接、固定 commit、分支身份 | 非整链兼容性认证 |
 
-详细范围随源码维护：
-- [numba2tilelang 验证记录](https://github.com/zishu0131-png/numba2tilelang/blob/main/docs/validation.md)
-- [tilelang2rvv 验证记录](https://github.com/zishu0131-png/tilelang2rvv/blob/main/docs/validation.md)
+详情：[转换器历史记录](../components/numba2tilelang/docs/validation.md) · [RVV 历史记录](../components/tilelang2rvv/docs/validation.md)。
 
-旧诊断套件未为发布而删除或放宽断言，未把所有失败笼统归因于转换缺陷。RVV 副本去掉默认 OpenMP 绕过后的数值复验仍未完成。研究环境里的其他局部结果不自动转借到此次发布。
+旧诊断未为发布删除或放宽断言，也未把所有失败统称为实现缺陷。RVV 副本去掉默认 OpenMP 绕过后的数值复验仍未完成。此次同仓不自动补齐这些缺口。
 
-## 历史记录
+## 更早历史
 
-2026-10-29 首次总仓快照使用转换器 183 基线：CPU演示 rc0，诊断首轮 7F2E，补辅助依赖后 7F3E；RVV 发布副本未重跑。原说明保留在 [历史版本验证文档](https://github.com/zishu0131-png/tilelang-riscv/blob/3058b8046098b2ff64fab26ba23a0a5f4a40fe8a/docs/validation.md)。历史文档不覆盖当前独立仓库结果。
+2026-10-29 首次总仓使用转换器 183：CPU 演示 rc0，诊断首轮 7F2E，补辅助依赖后 7F3E；RVV 发布副本未重跑。见 [历史文档](https://github.com/z1shuu/tilelang-riscv/blob/3058b8046098b2ff64fab26ba23a0a5f4a40fe8a/docs/validation.md)。不将其当作当前版本新结果。

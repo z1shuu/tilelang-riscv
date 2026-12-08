@@ -1,8 +1,10 @@
 # tilelang2rvv
 
-真实 TileLang/TVM PrimFunc → RVV intrinsic C → RV64GCV ELF 的独立研究消费器。
+> 当前维护位置：本总仓的 `components/tilelang2rvv`。计算源码与原独立仓库保持一致；历史发布记录按原日期理解。
 
-**[总项目：tilelang-riscv](https://github.com/zishu0131-png/tilelang-riscv) · [上游项目：numba2tilelang](https://github.com/zishu0131-png/numba2tilelang)**
+真实 TileLang/TVM PrimFunc → RVV intrinsic C → RV64GCV ELF 的研究组件。命令从 `components/tilelang2rvv` 运行。
+
+**[总项目：tilelang-riscv](../../README.md) · [上游项目：numba2tilelang](../numba2tilelang/README.md)**
 
 ## 架构与范围
 

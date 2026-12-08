@@ -1,21 +1,18 @@
-# 版本配套表
+# 版本与来源
 
-以下固定的是 **2026-10-31 三仓发布组合**，用于定位源码，不宣称已完成这两个版本的整链兼容性或数值验收。
+当前为单仓结构，组件位于 `components/`。以下是导入前固定的公开来源，不是新增整链兼容性认证。
 
-| 组件 | 发布 commit | 来源 | 本次验证 |
+| 组件 | 当前目录 | 原独立仓库提交 | 原清单 |
 |---|---|---|---|
-| [numba2tilelang](https://github.com/zishu0131-png/numba2tilelang) | [`939ba1b994ad3e5b92c6a8d53a64228a5d0f8032`](https://github.com/zishu0131-png/numba2tilelang/tree/939ba1b994ad3e5b92c6a8d53a64228a5d0f8032) | 189 基线 31 件核心原字节，加 5 件辅助/旧诊断/演示 | CPU 演示 rc0；旧诊断 22 tests，7 failures/3 errors |
-| [tilelang2rvv](https://github.com/zishu0131-png/tilelang2rvv) | [`dd3edbb74df837df33198fe1512f6c9a9c6504c6`](https://github.com/zishu0131-png/tilelang2rvv/tree/dd3edbb74df837df33198fe1512f6c9a9c6504c6) | 原总仓公开快照的 8 件 RVV 源码/支持文件 | 静态解析/身份检查；未重跑编译与 QEMU |
+| numba2tilelang | [转换器](../components/numba2tilelang/README.md) | `939ba1b994ad3e5b92c6a8d53a64228a5d0f8032` | [31 核心 + 5 辅助](../components/numba2tilelang/release-manifest.json) |
+| tilelang2rvv | [RVV 消费器](../components/tilelang2rvv/README.md) | `dd3edbb74df837df33198fe1512f6c9a9c6504c6` | [8 件源码/支持文件](../components/tilelang2rvv/release-manifest.json) |
 
-每个子仓的 `release-manifest.json` 记录源码 SHA-256 与来源。总仓 `components.json` 提供机器可读链接和 commit。
+机器可读关系见 [components.json](../components.json)。源码和原 release manifest 保持字节身份；README 调整为同仓导航。导入采用保留完整历史的 subtree merge，不使用 squash、rebase 或 force push。
 
-## 固定版本获取
+## 历史节点
 
-```sh
-git clone https://github.com/zishu0131-png/numba2tilelang.git
-git -C numba2tilelang checkout 939ba1b994ad3e5b92c6a8d53a64228a5d0f8032
-git clone https://github.com/zishu0131-png/tilelang2rvv.git
-git -C tilelang2rvv checkout dd3edbb74df837df33198fe1512f6c9a9c6504c6
-```
+- 初始总仓 `3058b8046098b2ff64fab26ba23a0a5f4a40fe8a`：183 转换器与 RVV 首次公开快照。
+- 拆分后总入口 `41d7c578911875d068085d4c009d3dbc9c70b03c`：只有导航，组件独立维护。
+- 本次合并：两个组件原提交成为总仓 main 的祖先。导入节点见 `components.json`，后续导航和验证文档单独提交。
 
-历史总仓快照：[`3058b8046098b2ff64fab26ba23a0a5f4a40fe8a`](https://github.com/zishu0131-png/tilelang-riscv/tree/3058b8046098b2ff64fab26ba23a0a5f4a40fe8a)，包含 183 前端和 RVV 首次公开副本。旧结果与新结果按版本分别引用。
+旧提交仍可检出。既有公开历史不删除、不重写；旧组件仓库仍保留，但当前开发入口只有本总仓。获取现在的完整源码只需普通 clone，无需递归初始化 submodule。
